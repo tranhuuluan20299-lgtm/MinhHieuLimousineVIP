@@ -1,0 +1,7 @@
+-- this script created at https://lambloxfruitscript.vercel.app/
+getgenv().ScriptTitle = "Minh Hiếu Limousine"
+getgenv().ScriptSubTitle = "V Max"
+getgenv().ScriptImage = "https://i.ibb.co/mrBw1g91/2-BB1-B112-D953-4-B38-92-DC-BAA11-F04-B62-E.png"
+getgenv().ScriptAuthorName = "MinhhieuLimousineVN ."
+getgenv().ScriptAuthorSubTitle = "Tiểu sự có mai thêm script V1.9.1"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
